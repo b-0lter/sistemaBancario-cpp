@@ -1,0 +1,5 @@
+# Archivos compilados de Dev-C++
+*.exe
+*.o
+*.layout
+Makefile.win
